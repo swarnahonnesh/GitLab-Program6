@@ -1,0 +1,2 @@
+"this is created inside feature branch"
+"Demonstrating git merge"
